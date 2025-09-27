@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Find the shape at the 35th position in the given pattern.<br><img width='100%' src='./assests/images/1.png'>",
+    "options": [
+      "./optionImg/1.png",
+      "./optionImg/2.png",
+      "./optionImg/3.png", 
+      "./optionImg/4.png"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Find the missing picture in the given pattern.<br><img width='95%' src='./assests/images/2.png'>",
+    "options": [
+      "./optionImg/5.png",
+      "./optionImg/6.png",
+      "./optionImg/7.png", 
+      "./optionImg/8.png"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "If the given pattern continues like this, which two shapes will be at 83rd and 84th position?<br><img width='95%' src='./assests/images/3.png'>",
+    "options": [
+      "./optionImg/9.png",
+      "./optionImg/10.png",
+      "./optionImg/11.png", 
+      "./optionImg/12.png"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "A pattern follows this repeating sequence: However, every 9th shape in the sequence is replaced by a circle. What are the 81st and 82nd shapes in the pattern?<br><img width='95%' src='./assests/images/4.png'>",
+    "options": [
+      "./optionImg/13.png",
+      "./optionImg/14.png",
+      "./optionImg/15.png", 
+      "./optionImg/16.png"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q5",
+    "question": "These shapes follow a pattern. Write the rule for each next shape in the pattern.<br><img width='90%' src='./assests/images/5.png'>",
+    "options": [
+      " Rotate the previous shape 60 degrees anticlockwise",
+      " Rotate the previous shape 60 degrees clockwise",
+      " Rotate the previous shape 45 degrees anticlockwise",
+      " Rotate the previous shape 45 degrees clockwise"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Choose the figure which will continue the given pattern.<br><img width='95%' src='./assests/images/6.png'>",
+    "options": [
+      "./optionImg/17.png",
+      "./optionImg/18.png",
+      "./optionImg/19.png", 
+      "./optionImg/20.png"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Different shapes are placed in the grid in a particular way.<br> Shape 1 → A1, Shape 2 → B3, Shape 3 → C5, Shape 4 → D1, Shape 5 → E3, Shape 6 → F5<br> If the placement pattern repeats after every 6 shapes. Find the position of 15th shape.<br><img width='40%' src='./assests/images/7.png'>",
+    "options": [" B14", " C17", " A17", " B17"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Observe the placement of boxes in the given gri If this pattern continues, find the grid reference of Box 19<br><img width='56%' src='./assests/images/8.png'>",
+    "options": [" C24", " C28", " A27", " A28"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Find the number of triangles in Step 15, if the given pattern continues like this.<br><img width='100%' src='./assests/images/9.png'>",
+    "options": [" 11", " 13", " 15", " 9"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Observe the pattern carefully and find the number of circles in Row 11 of Step 18<br><img width='100%' src='./assests/images/10.png'>",
+    "options": [" 5", " 6", " 7", " 8"],
+    "correct": 2
+  }
+]
